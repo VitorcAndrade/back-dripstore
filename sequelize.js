@@ -1,13 +1,13 @@
 const { Sequelize } = require('sequelize');
 
-const sequelize = new Sequelize('dripstore', 'postgres', '@Vitin085', {
+const sequelize = new Sequelize('dripstore', 'postgres', '123', {
   host: 'localhost',
   dialect: 'postgres'
 });
 
 async function testConnection(){
     try {
-      await sequelize.authenticate();
+        await sequelize.authenticate();
       console.log('Connection has been established successfully.');
     } catch (error) {
       console.error('Unable to connect to the database:', error);

@@ -10,7 +10,7 @@ Product.init(
             allowNull: true,
             defaultValue: false
         },
-        name: {
+        Name: {
             type: DataTypes.STRING(40),
             allowNull: false,
         },
@@ -18,7 +18,7 @@ Product.init(
             type: DataTypes.STRING(50),
             allowNull: false,
         },
-        useInMenu: {
+        use_in_menu: {
             type: DataTypes.BOOLEAN,
             allowNull: true,
             defaultValue: false
@@ -31,7 +31,7 @@ Product.init(
         description: {
             type: DataTypes.STRING(200),
         },
-        discount: {
+        price_with_discount: {
             type: DataTypes.DECIMAL(4,2),
             defaultValue: 0,
         },
